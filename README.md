@@ -2,7 +2,7 @@
 
 ## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About Me
 
-<img align="right" width = 250px height = 200px alt="Github" src="https://github.com/Mo-Alsehli/Mo-Alsehli/assets/98949843/92f233e8-fd56-4521-bc8e-b48fe669209a" />
+<img align="right" width = 250px height = 200px alt="Github" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExc2toeWtza200cDFlMmRtbzF2c2F2b2NxMjlmN3g4bGg5ZXh6dm1reiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" />
 
 I'm an Engineering student passionate about Software Development, Web Architectures, and Cybersecurity. I love building secure, scalable applications and auditing system infrastructure.
 
